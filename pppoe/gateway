@@ -1,0 +1,24 @@
+set -eu
+printf 'nameserver 1.1.1.1\nnameserver 1.0.0.1\n' >/etc/resolv.conf
+ip link set eth0 up
+test -z "$(ip route show default)"
+nft -f - <<'EOF'
+table inet triggers {
+    chain input {
+        type filter hook input priority filter; policy drop;
+        iifname "lo" accept
+        ct state established,related accept
+    }
+    chain output {
+        type filter hook output priority filter; policy drop;
+        oifname { "lo", "ppp0" } accept
+    }
+}
+EOF
+while :; do
+    if [ -s /run/secrets/peer ]; then
+        pppd file /run/secrets/peer plugin pppoe.so nic-eth0 unit 0 noauth noipdefault defaultroute \
+            mtu 1492 mru 1492 nodetach hide-password noipv6 lcp-echo-interval 15 lcp-echo-failure 3 || :
+    fi
+    sleep 5
+done

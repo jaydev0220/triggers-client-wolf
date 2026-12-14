@@ -1,0 +1,18 @@
+services:
+  gateway:
+    build: .
+    image: triggers-pppoe:local
+    container_name: triggers-pppoe
+    restart: "no"
+    cap_add: [NET_ADMIN]
+    devices: [/dev/ppp]
+    sysctls:
+      net.ipv6.conf.all.disable_ipv6: "1"
+    volumes:
+      - ${HOME}/.config/triggers-pppoe:/run/secrets:ro
+    dns: [1.1.1.1, 1.0.0.1]
+    networks: [wan]
+networks:
+  wan:
+    external: true
+    name: triggers-pppoe-wan
