@@ -1,0 +1,5 @@
+*
+!scripts
+!config/latest.json
+!Triggers.Client_4.10.2_amd64.deb
+**/__pycache__
