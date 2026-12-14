@@ -1,0 +1,71 @@
+name: Wolf image
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: '15 4 * * 1'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: edge or image version (x.y.z)
+        default: edge
+        required: true
+      redistribution:
+        description: Redistribution authorized
+        type: boolean
+      accepted:
+        description: NVIDIA, Minecraft, login, persistence and Moonlight acceptance passed for this revision
+        type: boolean
+permissions:
+  contents: read
+  packages: write
+jobs:
+  image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check upstream digest
+        run: |
+          digest=$(docker buildx imagetools inspect ghcr.io/games-on-whales/base-app:fedora | awk '/^Digest:/ {print $2}')
+          test -n "$digest"
+          grep -Fq "$digest" Dockerfile || echo "::warning::Review new GOW base $digest"
+      - name: Fetch seed and test
+        run: |
+          file=Triggers.Client_4.10.2_amd64.deb
+          curl -fsSL "https://github.com/SAOFR-DEV/Triggers-Client-Releases/releases/download/v4.10.2/$file" -o "$file"
+          echo "a4f9dc01cecda710ea0e9e9d3c3b435ca95c091a6383d9922c9308da377b977f  $file" | sha256sum -c -
+          PYTHONPATH=scripts python3 -m unittest discover tests
+          docker build --platform linux/amd64 -t triggers-client-wolf:local .
+          docker image inspect triggers-client-wolf:local --format '{{.Size}}'
+          bash tests/persistence.sh
+          docker run --network none --rm -v "$PWD/tests:/tests:ro" --entrypoint bash triggers-client-wolf:local /tests/headless.sh
+      - uses: anchore/sbom-action@v0
+        with:
+          image: triggers-client-wolf:local
+          upload-release-assets: false
+      - uses: anchore/scan-action@v6
+        with:
+          image: triggers-client-wolf:local
+          severity-cutoff: critical
+          output-format: table
+      - name: Publish approved release
+        if: github.event_name == 'workflow_dispatch' && inputs.redistribution
+        env:
+          TAG: ${{ inputs.tag }}
+          ACCEPTED: ${{ inputs.accepted }}
+          TOKEN: ${{ github.token }}
+        run: |
+          repo="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/triggers-client-wolf"
+          echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          tags=(edge)
+          if [[ "$TAG" != edge ]]; then
+            [[ "$TAG" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ && "$ACCEPTED" == true ]] || exit 1
+            if docker manifest inspect "$repo:$TAG" >/dev/null 2>&1; then exit 1; fi
+            tags=("$TAG" stable latest)
+          fi
+          for tag in "${tags[@]}"; do
+            docker tag triggers-client-wolf:local "$repo:$tag"
+            docker push "$repo:$tag"
+          done
