@@ -1,0 +1,55 @@
+{
+  "version": "4.10.2",
+  "notes": "# Triggers Client 4.10.2\r\n\r\n- Pack de ressources SAO : il reste actif et passe au-dessus des ressources des mods (textures cassées corrigées).\r\n- Le pack SAO n'est plus retiré par erreur au démarrage du jeu.\r\n- Un fichier mis à jour pendant le lancement ne bloque plus le jeu : il est retéléchargé automatiquement.\r\n- Instances « Rust 26.3 » : plus de fenêtre de terminal ouverte à côté du jeu, et les presets de qualité règlent aussi les options graphiques du moteur.\r\n- Connexion Microsoft : le jeton est renouvelé plus tôt, et pendant la partie si le jeu le demande (fin des « Session non valide » après plusieurs heures de jeu).\r\n- Le launcher consomme moins quand il est réduit dans la barre des tâches.\r\n- Corrections diverses.",
+  "pub_date": "2026-12-08T16:20:02.057Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTUhpYjdtWEw5RWUreGJSc3BsS3Y3NVltcERWTGZ6VlA3Q0VXTHdxZFBrSHNWVDZicXBzajFPU0NJMHE0ajE0eGFacnp4dm54anZwMzlTMURTRUZmdm85K3l0R0Zhd0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2MDM1CWZpbGU6VHJpZ2dlcnMgQ2xpZW50LmFwcC50YXIuZ3oJdmVyc2lvbjo0LjEwLjIKd3lXcjBDbkFISWxZUWhUR0Nua0gyTGtkcnA2NUViOXBVdFh0VjBHTm5uN2hNQ2dIdC9IakhiemZLUkV3Yk9nUVVBU1VXN0Y0cW8wWWhxcnJxdnAxQ2c9PQo=",
+      "url": "https://github.com/SAOFR-DEV/Triggers-Client-Releases/releases/download/v4.10.2/Triggers.Client_aarch64.app.tar.gz"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTUhpYjdtWEw5RWUreGJSc3BsS3Y3NVltcERWTGZ6VlA3Q0VXTHdxZFBrSHNWVDZicXBzajFPU0NJMHE0ajE0eGFacnp4dm54anZwMzlTMURTRUZmdm85K3l0R0Zhd0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2MDM1CWZpbGU6VHJpZ2dlcnMgQ2xpZW50LmFwcC50YXIuZ3oJdmVyc2lvbjo0LjEwLjIKd3lXcjBDbkFISWxZUWhUR0Nua0gyTGtkcnA2NUViOXBVdFh0VjBHTm5uN2hNQ2dIdC9IakhiemZLUkV3Yk9nUVVBU1VXN0Y0cW8wWWhxcnJxdnAxQ2c9PQo=",
+      "url": "https://github.com/SAOFR-DEV/Triggers-Client-Releases/releases/download/v4.10.2/Triggers.Client_aarch64.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTUhpYjdtWEw5RVlwWmY3QkliZDZtUzZqRU5yeHEzUTF0MWI3eGtxaS80VWFGNmhvVUFOWXpEYlpveUxralZqelNCMEtRczhnUWpwL2s2WXY1ejdjNW1lZzdROWFFdFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2MjM2CWZpbGU6VHJpZ2dlcnMgQ2xpZW50XzQuMTAuMl94NjRfZW4tVVMubXNpCXZlcnNpb246NC4xMC4yCld4R0FOdXlseXR1dmU1M3czZ1FOTjVDSVlHV2JjMWQ2Y0ttSzhJWXZHTGRDNkhwcStpZi9PSGFuZldMd0E3QWFtck1VZHk5MjJUdHhCL3Y5TkFqQkF3PT0K",
+      "url": "https://github.com/SAOFR-DEV/Triggers-Client-Releases/releases/download/v4.10.2/Triggers.Client_4.10.2_x64_en-US.msi"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTUhpYjdtWEw5RVlwWmY3QkliZDZtUzZqRU5yeHEzUTF0MWI3eGtxaS80VWFGNmhvVUFOWXpEYlpveUxralZqelNCMEtRczhnUWpwL2s2WXY1ejdjNW1lZzdROWFFdFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2MjM2CWZpbGU6VHJpZ2dlcnMgQ2xpZW50XzQuMTAuMl94NjRfZW4tVVMubXNpCXZlcnNpb246NC4xMC4yCld4R0FOdXlseXR1dmU1M3czZ1FOTjVDSVlHV2JjMWQ2Y0ttSzhJWXZHTGRDNkhwcStpZi9PSGFuZldMd0E3QWFtck1VZHk5MjJUdHhCL3Y5TkFqQkF3PT0K",
+      "url": "https://github.com/SAOFR-DEV/Triggers-Client-Releases/releases/download/v4.10.2/Triggers.Client_4.10.2_x64_en-US.msi"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTUhpYjdtWEw5RVhwT3lkQXFocTYwMWtrNU51YXF0cTIzbVkwZ3JhaEZmdWdLTFRZRkRueStJN25STlpjYktRTjExTXlLVVUyaFFyc0hHMjhHRTMvZFFsV1orYUFoVWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2MjM2CWZpbGU6VHJpZ2dlcnMgQ2xpZW50XzQuMTAuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246NC4xMC4yCjVSNnRjVDV5bWlYY3lTWWhPVVR3T1dDRE9SdElFajdEam1ocHFwbDZ2Z3dNNmtKbEQ2T1lWWWhDcHgxR05IWVhUK2Y2Vkp2a2JQbHpjd0ZFWHNIa0RnPT0K",
+      "url": "https://github.com/SAOFR-DEV/Triggers-Client-Releases/releases/download/v4.10.2/Triggers.Client_4.10.2_x64-setup.exe"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTUhpYjdtWEw5RVk3VHBRWFR3di9tcDdNbEdKTktmSEhBV3pFRW5qaXRoekJaSHc4elJsQS9TUm9yNzJnUWkyWWl2aE9kTWttcXNpRGhndDViM1pXSVBZK3FLOGt3Vnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2NjE2CWZpbGU6VHJpZ2dlcnMgQ2xpZW50XzQuMTAuMl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjQuMTAuMgpyT2duaEd1bmpqMC9vdUhydWdKeEUrVkZSYjZQdWVSYzdyZWlPNmQrdXlMYU5XQ09CYTNWVDQ0MU9PbFdFalUydmJ5cEpBcHlnS3YwSWRBdE45eWNCdz09Cg==",
+      "url": "https://github.com/SAOFR-DEV/Triggers-Client-Releases/releases/download/v4.10.2/Triggers.Client_4.10.2_amd64.AppImage"
+    },
+    "linux-x86_64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTUhpYjdtWEw5RVk3VHBRWFR3di9tcDdNbEdKTktmSEhBV3pFRW5qaXRoekJaSHc4elJsQS9TUm9yNzJnUWkyWWl2aE9kTWttcXNpRGhndDViM1pXSVBZK3FLOGt3Vnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2NjE2CWZpbGU6VHJpZ2dlcnMgQ2xpZW50XzQuMTAuMl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjQuMTAuMgpyT2duaEd1bmpqMC9vdUhydWdKeEUrVkZSYjZQdWVSYzdyZWlPNmQrdXlMYU5XQ09CYTNWVDQ0MU9PbFdFalUydmJ5cEpBcHlnS3YwSWRBdE45eWNCdz09Cg==",
+      "url": "https://github.com/SAOFR-DEV/Triggers-Client-Releases/releases/download/v4.10.2/Triggers.Client_4.10.2_amd64.AppImage"
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTUhpYjdtWEw5RWJMcVBtTFdsMXIvR3pWMy8wdzdCdmJWeWYzNHdxczd3REgvbUNJQjRQOHQwSjJmUUpCSHNsKzlOUmJVSjB1MUZWa1BmUXNWazR3bWsvMlZUSkFpOXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2NjE2CWZpbGU6VHJpZ2dlcnMgQ2xpZW50XzQuMTAuMl9hbWQ2NC5kZWIJdmVyc2lvbjo0LjEwLjIKZGtYSEJrUG1qM3piZHNnMVAvZVlMRE5DQUppck1lcmVqSU1iTk82elcweGZ6VTdpbDNWUlJ4V080UElJUHlGdDVveXhPRWNaT01PUWllbU0vdVFtREE9PQo=",
+      "url": "https://github.com/SAOFR-DEV/Triggers-Client-Releases/releases/download/v4.10.2/Triggers.Client_4.10.2_amd64.deb"
+    },
+    "linux-x86_64-rpm": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTUhpYjdtWEw5RWRVZ1BBb3pCa1Vlb1d1c2JreWQ0d3Njdmwya0JoUjVndlYxaVN4NEp2azNPWGd3c2JObERRd2RpWUtjUmd0OHZ4bGhqTm90OEtKa09GL1o5M1lRU1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2NjE2CWZpbGU6VHJpZ2dlcnMgQ2xpZW50LTQuMTAuMi0xLng4Nl82NC5ycG0JdmVyc2lvbjo0LjEwLjIKSnVpSzJqMnpIczhhUWtEKzdlWE53Zk93VUppYjZIQ1lzanZnUmEreHBBbi9QZDlSZVRpdThpWENveDVTY0F3TGpPZlJJTWREbEQ1YVlwdldpTWNGRGc9PQo=",
+      "url": "https://github.com/SAOFR-DEV/Triggers-Client-Releases/releases/download/v4.10.2/Triggers.Client-4.10.2-1.x86_64.rpm"
+    },
+    "windows-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTUhpYjdtWEw5RVV4VVJSNGxDUWg3eFlJMVQ5ZzZMUnpTRHZCQWo4OGRJbmthZ2RtWDRWc1lVSVV5R3JlaldaRlV4OEduSFJOVjZDZlNKclFRSDlGZ0twQ0VUYWlqcmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2Nzk3CWZpbGU6VHJpZ2dlcnMgQ2xpZW50XzQuMTAuMl9hcm02NF9lbi1VUy5tc2kJdmVyc2lvbjo0LjEwLjIKb2VCZVZwakFlV3Zta21Ia0xRQktTWWRnR3JoM1hieGFObmdSRGFxM0pqa0IySU9LQjBTMU1ZdXZYa25KOSt3Z1htWkpUMHNiNkFNSldjMGZvUlp3QWc9PQo=",
+      "url": "https://github.com/SAOFR-DEV/Triggers-Client-Releases/releases/download/v4.10.2/Triggers.Client_4.10.2_arm64_en-US.msi"
+    },
+    "windows-aarch64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTUhpYjdtWEw5RVV4VVJSNGxDUWg3eFlJMVQ5ZzZMUnpTRHZCQWo4OGRJbmthZ2RtWDRWc1lVSVV5R3JlaldaRlV4OEduSFJOVjZDZlNKclFRSDlGZ0twQ0VUYWlqcmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2Nzk3CWZpbGU6VHJpZ2dlcnMgQ2xpZW50XzQuMTAuMl9hcm02NF9lbi1VUy5tc2kJdmVyc2lvbjo0LjEwLjIKb2VCZVZwakFlV3Zta21Ia0xRQktTWWRnR3JoM1hieGFObmdSRGFxM0pqa0IySU9LQjBTMU1ZdXZYa25KOSt3Z1htWkpUMHNiNkFNSldjMGZvUlp3QWc9PQo=",
+      "url": "https://github.com/SAOFR-DEV/Triggers-Client-Releases/releases/download/v4.10.2/Triggers.Client_4.10.2_arm64_en-US.msi"
+    },
+    "windows-aarch64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTUhpYjdtWEw5RVlhMkRUQ3NMUStwSzJkMkllVnB4Q3NDQlN4L2J0Y0hMRGs1Q1FMSU1LTUJYUGdieW9Bd2d3cU9KRllydmY0YVNPL3FNcmNIcEhwVzkreitnS1BJZFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2Nzk3CWZpbGU6VHJpZ2dlcnMgQ2xpZW50XzQuMTAuMl9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjo0LjEwLjIKcFc5ZXF1VTFGWFhhTHZBYnUrU0oreDVxY2ZyNldNWWFPeUE3M1R4SGsvUDhnRHI3d2prcVFHaWYzK2UxV3Vxa0JGWEhuUGpESU5HeVV3blhzYUoyQ0E9PQo=",
+      "url": "https://github.com/SAOFR-DEV/Triggers-Client-Releases/releases/download/v4.10.2/Triggers.Client_4.10.2_arm64-setup.exe"
+    }
+  }
+}
