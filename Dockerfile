@@ -17,7 +17,7 @@ RUN dnf remove -y --no-autoremove kitty-kitten && \
     sed -i 's/^exec gosu "${UNAME}" /exec setpriv --reuid="${UNAME}" --regid="$(id -g "$UNAME")" --init-groups -- /' /entrypoint.sh && \
     grep -q '^exec setpriv ' /entrypoint.sh && rm /usr/bin/gosu
 # WebKitGTK needs autoaudiosink and a PulseAudio sink on the login page.
-RUN dnf install -y --setopt=install_weak_deps=False gstreamer1-plugins-good && dnf clean all
+RUN dnf install -y --setopt=install_weak_deps=False gstreamer1-plugins-good openbox && dnf clean all
 COPY --from=extractor /seed /opt/seed
 COPY scripts /opt/triggers
 COPY --chmod=755 scripts/startup.sh /opt/gow/startup-app.sh
